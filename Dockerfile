@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:26.15.0-bookworm-slim@sha256:b3dbaf0531ffedead011f14afc779688202fc975f89d2cebf2a63e8beed89e8a AS web-builder
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS web-builder
 WORKDIR /web
 
 # pnpm is the project's package manager (pinned via package.json#packageManager).
