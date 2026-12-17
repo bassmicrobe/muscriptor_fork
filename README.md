@@ -28,7 +28,7 @@ CPU のみなら `small`、速度と精度のバランスは `medium`、精度�
 - **パッケージ管理**: uv、[Typer](https://typer.tiangolo.com/) CLI
 - **モデル / 推論**: PyTorch、safetensors、Hugging Face Hub、einops、soundfile、mido
 - **サーバー**: FastAPI、Uvicorn（`POST /transcribe` は SSE）
-- **フロントエンド**（`web/`）: React、TypeScript、Vite、Tailwind CSS、pnpm 10.20.0、Node.js 26.12.1、[SpessaSynth](https://github.com/spessasus/spessasynth_lib)
+- **フロントエンド**（`web/`）: React、TypeScript、Vite、Tailwind CSS、pnpm 10.20.0、Node.js 26.15.0、[SpessaSynth](https://github.com/spessasus/spessasynth_lib)
 - **その他**: Docker（`Dockerfile`）、auralize 用 fluidsynth、pytest、pre-commit（Ruff / uv-lock）
 
 ## セットアップ
@@ -83,7 +83,7 @@ cd web && pnpm install && pnpm run build && cd ..
 
 `pnpm run build` は一度必要です。出力先は `muscriptor/web_dist/` で、存在すれば FastAPI が自動マウントします。PyPI の wheel にも同梱されるため、`uvx muscriptor serve` はチェックアウトなしで動きます。
 
-開発時の Node.js は 26.12.1、pnpm は 10.20.0 です（[docs/frontend-nodejs-runtime.md](docs/frontend-nodejs-runtime.md)）。
+開発時の Node.js は 26.15.0、pnpm は 10.20.0 です（[docs/frontend-nodejs-runtime.md](docs/frontend-nodejs-runtime.md)）。
 
 サウンドフォントは同梱しません。サーバーは初回利用時に [MuScriptor/assets](https://huggingface.co/MuScriptor/assets) から `MuseScore_General.sf2`（215 MB、`/auralize` 用）と `MuseScore_General.sf3`（38 MB、UI 再生用）を取得し、ローカルにキャッシュします（`muscriptor/soundfonts.py`）。
 
