@@ -24,7 +24,7 @@ CPU のみなら `small`、速度と精度のバランスは `medium`、精度�
 
 ## 技術スタック
 
-- **Python** 3.10 以上（このリポジトリの `.python-version` は 3.13。Intel Mac は 3.10–3.12）
+- **Python** 3.11 以上（このリポジトリの `.python-version` は 3.13。Intel Mac は 3.11–3.12）
 - **パッケージ管理**: uv、[Typer](https://typer.tiangolo.com/) CLI
 - **モデル / 推論**: PyTorch、safetensors、Hugging Face Hub、einops、soundfile、mido
 - **サーバー**: FastAPI、Uvicorn（`POST /transcribe` は SSE）
@@ -72,7 +72,7 @@ pip install muscriptor
 > uvx --python 3.12 muscriptor serve
 > ```
 >
-> pip / uv で入れる場合も Python 3.10–3.12 を使います。
+> pip / uv で入れる場合も Python 3.11–3.12 を使います。
 
 ### Web UI のビルド（ソースから動かす場合）
 
