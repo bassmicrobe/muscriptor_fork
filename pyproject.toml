@@ -7,7 +7,7 @@ name = "muscriptor"
 version = "0.2.2a1"
 description = "Audio-to-MIDI transcription using a transformer language model"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Kyutai x Mirelo" }]
@@ -16,7 +16,6 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -38,6 +37,8 @@ dependencies = [
     "huggingface_hub>=0.13",
     "typer>=0.10",
     "fastapi>=0.136.3",
+    "starlette>=1.11.0",  # GHSA-g2cf-gvmv-xqv6
+
     "uvicorn[standard]>=0.48.0",
     "httpx>=0.28.1",
     "python-multipart>=0.0.29",
